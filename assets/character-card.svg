@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Komi-san-kugi Anime RPG Character Card">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120926"/>
+      <stop offset="55%" stop-color="#1e103d"/>
+      <stop offset="100%" stop-color="#140a2b"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.88; }
+      50%      { opacity: 1; }
+    }
+    .ring { transform-origin: 150px 150px; animation: spin 22s linear infinite; }
+    .bar  { animation: barPulse 2.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="6" y="6" width="988" height="288" rx="20" fill="url(#cardBg)" stroke="url(#cardStroke)" stroke-width="2.2"/>
+  <rect x="14" y="14" width="972" height="272" rx="14" fill="none" stroke="#e9d5ff" stroke-width="0.7" opacity="0.28"/>
+
+  <!-- Top Header Strip -->
+  <rect x="28" y="24" width="246" height="26" rx="13" fill="#2e1065" stroke="#c084fc" stroke-width="1"/>
+  <text x="151" y="41" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.6" fill="#f5d0fe">
+    ✦ ANIME GUILD CARD • RANK S+ ✦
+  </text>
+
+  <!-- Left Avatar Crest -->
+  <g class="ring" opacity="0.5" stroke="#c084fc" fill="none">
+    <circle cx="150" cy="150" r="82" stroke-width="1.4" stroke-dasharray="8 6"/>
+    <polygon points="150,74 216,188 84,188" stroke-width="1"/>
+    <polygon points="150,226 216,112 84,112" stroke-width="1"/>
+  </g>
+  <circle cx="150" cy="150" r="62" fill="#170b30" stroke="#f472b6" stroke-width="2.4"/>
+
+  <!-- Cute Neko-Witch Crest inside circle -->
+  <path d="M123,136 L119,110 L142,125 Z" fill="#2e1065" stroke="#f9a8d4" stroke-width="1.8"/>
+  <path d="M177,136 L181,110 L158,125 Z" fill="#2e1065" stroke="#f9a8d4" stroke-width="1.8"/>
+  <ellipse cx="150" cy="154" rx="34" ry="29" fill="#241247" stroke="#e9d5ff" stroke-width="1.8"/>
+  <circle cx="137" cy="153" r="6.5" fill="#fefeff"/>
+  <circle cx="137.5" cy="153.5" r="4" fill="#581c87"/>
+  <circle cx="135.5" cy="151" r="1.8" fill="#ffffff"/>
+  <circle cx="163" cy="153" r="6.5" fill="#fefeff"/>
+  <circle cx="162.5" cy="153.5" r="4" fill="#581c87"/>
+  <circle cx="160.5" cy="151" r="1.8" fill="#ffffff"/>
+  <ellipse cx="126" cy="162" rx="5" ry="2.6" fill="#f472b6" opacity="0.65"/>
+  <ellipse cx="174" cy="162" rx="5" ry="2.6" fill="#f472b6" opacity="0.65"/>
+  <path d="M146,163 Q148,166 150,163 Q152,166 154,163" fill="none" stroke="#fbcfe8" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- LV.99 Badge -->
+  <rect x="108" y="224" width="84" height="24" rx="12" fill="url(#barPurple)"/>
+  <text x="150" y="240" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="900" letter-spacing="1.2" fill="#ffffff">LV. 99 ✦</text>
+
+  <!-- Vertical Divider -->
+  <line x1="292" y1="36" x2="292" y2="264" stroke="#a855f7" stroke-width="1.2" opacity="0.45" stroke-dasharray="5 5"/>
+
+  <!-- Middle Profile Details -->
+  <g font-family="'Segoe UI', 'Hiragino Sans', system-ui, sans-serif">
+    <text x="322" y="58" font-size="23" font-weight="900" fill="#fdf4ff" letter-spacing="1">Komi-san-kugi</text>
+    <text x="322" y="81" font-size="13.5" font-weight="600" fill="#f9a8d4">Class: Ashen Witch × Shy Cat Coder (灰の魔女)</text>
+
+    <g font-size="13" fill="#e9d5ff">
+      <text x="322" y="116"><tspan fill="#c084fc" font-weight="700">🌸 Guild:</tspan> Komi's Notebook &amp; Wandering Devs</text>
+      <text x="322" y="144"><tspan fill="#c084fc" font-weight="700">🗺️ Origin:</tspan> Vietnam 🇻🇳 (UTC+7)</text>
+      <text x="322" y="172"><tspan fill="#c084fc" font-weight="700">🔮 Main Spells:</tspan> JavaScript • Python • C# • Blender 3D</text>
+      <text x="322" y="200"><tspan fill="#c084fc" font-weight="700">🎵 Buffs:</tspan> Anime OSTs • Lo-fi • Matcha Latte</text>
+      <text x="322" y="228"><tspan fill="#c084fc" font-weight="700">📜 Active Quest:</tspan> Building magical web &amp; 3D apps</text>
+    </g>
+
+    <!-- Trait Tags -->
+    <rect x="322" y="246" width="98" height="24" rx="8" fill="#2e1065" stroke="#f472b6" stroke-width="1"/>
+    <text x="371" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#fbcfe8">#KomiSan</text>
+
+    <rect x="430" y="246" width="92" height="24" rx="8" fill="#2e1065" stroke="#c084fc" stroke-width="1"/>
+    <text x="476" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#e9d5ff">#Elaina</text>
+
+    <rect x="532" y="246" width="112" height="24" rx="8" fill="#2e1065" stroke="#38bdf8" stroke-width="1"/>
+    <text x="588" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#bae6fd">#AnimeDev</text>
+  </g>
+
+  <!-- Right RPG Stats -->
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace">
+    <text x="688" y="56" font-size="13.5" font-weight="800" letter-spacing="1.4" fill="#fde68a">⚡ CHARACTER STATS</text>
+
+    <!-- Stat 1 -->
+    <text x="688" y="88" font-size="11.5" fill="#f3e8ff">CODE MAGIC</text>
+    <text x="955" y="88" text-anchor="end" font-size="11.5" font-weight="700" fill="#f9a8d4">95 / 100</text>
+    <rect x="688" y="96" width="268" height="10" rx="5" fill="#261347"/>
+    <rect x="688" y="96" width="254" height="10" rx="5" fill="url(#barPurple)" class="bar" filter="url(#glow)"/>
+
+    <!-- Stat 2 -->
+    <text x="688" y="132" font-size="11.5" fill="#f3e8ff">ANIME ENERGY</text>
+    <text x="955" y="132" text-anchor="end" font-size="11.5" font-weight="700" fill="#fde68a">MAX 100%</text>
+    <rect x="688" y="140" width="268" height="10" rx="5" fill="#261347"/>
+    <rect x="688" y="140" width="268" height="10" rx="5" fill="url(#barPink)" class="bar" filter="url(#glow)"/>
+
+    <!-- Stat 3 -->
+    <text x="688" y="176" font-size="11.5" fill="#f3e8ff">3D &amp; CREATIVITY</text>
+    <text x="955" y="176" text-anchor="end" font-size="11.5" font-weight="700" fill="#7dd3fc">90 / 100</text>
+    <rect x="688" y="184" width="268" height="10" rx="5" fill="#261347"/>
+    <rect x="688" y="184" width="241" height="10" rx="5" fill="url(#barCyan)" class="bar"/>
+
+    <!-- Stat 4 (Funny Komi-san reference!) -->
+    <text x="688" y="220" font-size="11.5" fill="#f3e8ff">COMMUNICATION (KOMI)</text>
+    <text x="955" y="220" text-anchor="end" font-size="11.5" font-weight="700" fill="#f472b6">18 / 100</text>
+    <rect x="688" y="228" width="268" height="10" rx="5" fill="#261347"/>
+    <rect x="688" y="228" width="49" height="10" rx="5" fill="#f472b6" class="bar"/>
+
+    <text x="688" y="264" font-size="10.5" fill="#c4b5fd" opacity="0.88">✎ Uses GitHub commits instead of speaking...</text>
+  </g>
+</svg>

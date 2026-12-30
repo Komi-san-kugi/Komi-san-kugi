@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Anime Twilight Footer Wave">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#9333ea" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e103d"/>
+      <stop offset="50%" stop-color="#3b1670"/>
+      <stop offset="100%" stop-color="#1a0d36"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="150" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes waveShift1 {
+      0%, 100% { transform: translateX(0px); }
+      50%      { transform: translateX(-45px); }
+    }
+    @keyframes waveShift2 {
+      0%, 100% { transform: translateX(-30px); }
+      50%      { transform: translateX(25px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; }
+      50%      { opacity: 1; }
+    }
+    .w1 { animation: waveShift1 7s ease-in-out infinite; }
+    .w2 { animation: waveShift2 9s ease-in-out infinite; }
+    .st { animation: twinkle 3s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="150" fill="#0d071c"/>
+
+    <!-- Animated Back Wave -->
+    <path class="w1" d="M-60,62 C160,18 360,104 600,56 C840,8 1040,94 1280,52 L1280,160 L-60,160 Z" fill="url(#wave1)"/>
+
+    <!-- Animated Front Wave -->
+    <path class="w2" d="M-60,84 C190,126 420,42 660,88 C900,132 1080,52 1280,82 L1280,160 L-60,160 Z" fill="url(#wave2)"/>
+
+    <!-- Sparkles -->
+    <circle cx="140" cy="34" r="2.2" fill="#f9a8d4" class="st"/>
+    <circle cx="320" cy="24" r="1.8" fill="#fde68a" class="st"/>
+    <circle cx="880" cy="28" r="2.2" fill="#f9a8d4" class="st"/>
+    <circle cx="1060" cy="36" r="1.8" fill="#c4b5fd" class="st"/>
+
+    <!-- Footer Sign-off -->
+    <text x="600" y="96" text-anchor="middle" font-family="'Hiragino Sans', 'Yu Gothic', 'Segoe UI', sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="#fdf4ff">
+      ✦ またね！ — See you on the next journey, Traveler ✦
+    </text>
+    <text x="600" y="124" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#f9a8d4">
+      Made with 💜 &amp; Anime Magic by Komi-san-kugi 🌸
+    </text>
+  </g>
+</svg>

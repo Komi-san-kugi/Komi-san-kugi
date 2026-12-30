@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Sakura Magic Divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#c084fc" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#f472b6" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#c084fc" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.88); opacity: 0.78; }
+      50%      { transform: scale(1.16); opacity: 1; }
+    }
+    @keyframes sway {
+      0%, 100% { transform: translateY(-2px) rotate(-8deg); }
+      50%      { transform: translateY(2px) rotate(8deg); }
+    }
+    .crystal { transform-origin: 600px 22px; animation: pulse 2.8s ease-in-out infinite; }
+    .pLeft   { transform-origin: 545px 22px; animation: sway 3.2s ease-in-out infinite; }
+    .pRight  { transform-origin: 655px 22px; animation: sway 3.2s ease-in-out 1.2s infinite; }
+  </style>
+
+  <line x1="40" y1="22" x2="1160" y2="22" stroke="url(#divLine)" stroke-width="2"/>
+  <circle cx="480" cy="22" r="2.5" fill="#e9d5ff" opacity="0.8"/>
+  <circle cx="720" cy="22" r="2.5" fill="#e9d5ff" opacity="0.8"/>
+
+  <!-- Left Sakura Petal -->
+  <g class="pLeft">
+    <path d="M545,14 C549,16 551,21 548,26 C546,29 545,30 545,30 C545,30 544,29 542,26 C539,21 541,16 545,14 Z" fill="#f9a8d4"/>
+  </g>
+  <!-- Right Sakura Petal -->
+  <g class="pRight">
+    <path d="M655,14 C659,16 661,21 658,26 C656,29 655,30 655,30 C655,30 654,29 652,26 C649,21 651,16 655,14 Z" fill="#f9a8d4"/>
+  </g>
+
+  <!-- Center Magic Crystal -->
+  <g class="crystal" filter="url(#glow)">
+    <polygon points="600,8 611,22 600,36 589,22" fill="#f472b6" stroke="#fdf2f8" stroke-width="1.4"/>
+    <polygon points="600,14 605,22 600,30 595,22" fill="#fde68a"/>
+  </g>
+</svg>

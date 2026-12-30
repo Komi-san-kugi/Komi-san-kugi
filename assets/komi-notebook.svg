@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Komi-san Communication Notebook">
+  <defs>
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf4ff"/>
+      <stop offset="100%" stop-color="#f5e9ff"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .pen-cursor { animation: blink 1s steps(1) infinite; }
+  </style>
+
+  <!-- Notebook Shadow & Base -->
+  <rect x="14" y="24" width="972" height="186" rx="16" fill="#3b0764" opacity="0.35"/>
+  <rect x="10" y="18" width="980" height="188" rx="16" fill="url(#paperGrad)" stroke="#c084fc" stroke-width="2.5"/>
+
+  <!-- Notebook Spiral Rings -->
+  <g fill="url(#ringGrad)">
+    <rect x="64"  y="6" width="10" height="24" rx="5"/>
+    <rect x="128" y="6" width="10" height="24" rx="5"/>
+    <rect x="192" y="6" width="10" height="24" rx="5"/>
+    <rect x="256" y="6" width="10" height="24" rx="5"/>
+    <rect x="320" y="6" width="10" height="24" rx="5"/>
+    <rect x="384" y="6" width="10" height="24" rx="5"/>
+    <rect x="448" y="6" width="10" height="24" rx="5"/>
+    <rect x="512" y="6" width="10" height="24" rx="5"/>
+    <rect x="576" y="6" width="10" height="24" rx="5"/>
+    <rect x="640" y="6" width="10" height="24" rx="5"/>
+    <rect x="704" y="6" width="10" height="24" rx="5"/>
+    <rect x="768" y="6" width="10" height="24" rx="5"/>
+    <rect x="832" y="6" width="10" height="24" rx="5"/>
+    <rect x="896" y="6" width="10" height="24" rx="5"/>
+  </g>
+
+  <!-- Notebook Ruled Lines -->
+  <g stroke="#d8b4fe" stroke-width="1.1" opacity="0.75">
+    <line x1="36" y1="68"  x2="964" y2="68"/>
+    <line x1="36" y1="104" x2="964" y2="104"/>
+    <line x1="36" y1="140" x2="964" y2="140"/>
+    <line x1="36" y1="176" x2="964" y2="176"/>
+  </g>
+  <!-- Pink Margin Line -->
+  <line x1="74" y1="34" x2="74" y2="196" stroke="#f472b6" stroke-width="1.6" opacity="0.65"/>
+
+  <!-- Notebook Header Tag -->
+  <rect x="752" y="34" width="212" height="26" rx="13" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="858" y="51" text-anchor="middle" font-family="'Hiragino Sans', 'Yu Gothic', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#6b21a8">
+    ✎ 古見さんのノート • NOTE #01
+  </text>
+
+  <!-- Handwritten-feel Messages -->
+  <g font-family="'Segoe UI', 'Hiragino Sans', system-ui, sans-serif" fill="#3b0764">
+    <text x="94" y="60" font-size="16" font-weight="700">
+      "...X-xin chào! Cảm ơn bạn đã ghé thăm góc nhỏ anime của mình nha..." 🌸
+    </text>
+    <text x="94" y="96" font-size="15.5" font-weight="600" fill="#581c87">
+      "Mình thích lập trình Web, Python, C#, dựng 3D với Blender &amp; cày anime xuyên đêm ✨"
+    </text>
+    <text x="94" y="132" font-size="15.5" font-weight="600" fill="#6b21a8">
+      "Mục tiêu: Kết bạn với 100 lập trình viên &amp; xây dựng những dự án thật đẹp như phép thuật của Elaina 🪄"
+    </text>
+    <text x="94" y="168" font-size="15" font-weight="700" fill="#9d174d">
+      "Nếu bạn thấy repo nào thú vị, hãy thả một ⭐ cho mình vui nhé! (•̀ᴗ•́)و ̑̑"
+    </text>
+  </g>
+  <rect x="656" y="152" width="3" height="20" rx="1.5" fill="#db2777" class="pen-cursor"/>
+
+  <!-- Cute Cat Paw Doodle Bottom Right -->
+  <g transform="translate(918, 160)" fill="#f472b6" opacity="0.65">
+    <ellipse cx="0" cy="6" rx="11" ry="8"/>
+    <circle cx="-11" cy="-5" r="4"/>
+    <circle cx="-3.5" cy="-9" r="4"/>
+    <circle cx="4.5" cy="-9" r="4"/>
+    <circle cx="11.5" cy="-5" r="4"/>
+  </g>
+</svg>
