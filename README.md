@@ -12,6 +12,11 @@
 
 <!-- ✦ STATUS BADGES ✦ -->
 <p>
+  <a href="https://komi-san-kugi.github.io/">
+    <img src="https://img.shields.io/badge/%E2%9C%A6%20ANIME%20PORTFOLIO%20%2F%20CV-komi--san--kugi.github.io-f472b6?style=for-the-badge&labelColor=2e1065&logo=sparkles&logoColor=fde68a" alt="Anime Portfolio Website" />
+  </a>
+</p>
+<p>
   <img src="https://komarev.com/ghpvc/?username=Komi-san-kugi&label=TRAVELERS&color=a855f7&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/Komi-san-kugi?tab=followers">
     <img src="https://img.shields.io/github/followers/Komi-san-kugi?label=GUILD%20MEMBERS&style=for-the-badge&color=f472b6&labelColor=1e103d&logo=github&logoColor=fbcfe8" alt="Followers" />
